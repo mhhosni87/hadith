@@ -59,7 +59,7 @@ section{scroll-margin-top:84px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--teal-ink)}
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--teal-ink) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
-.nav-logo img{height:44px;width:auto;margin-block:-4px}
+.nav-logo img{height:46px;width:auto;margin-block:-4px}
 .nav-links{display:flex;gap:26px;margin-inline-start:auto;font-size:15px;font-weight:500;color:var(--on-teal-muted)}
 .nav-links a{padding:6px 2px;position:relative;transition:color .2s}
 .nav-links a:hover{color:#fff}
@@ -211,6 +211,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .person p{font-size:15.5px;color:var(--muted);margin-top:4px;line-height:1.7}
 .lead p{color:var(--on-teal-muted)}
 .person>div{min-width:0;position:relative;z-index:1}
+.person a.mail{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:14.5px;font-weight:500;color:var(--accent-text);word-break:break-all;transition:color .2s}
+.person a.mail:hover{color:var(--gold)}
+.lead a.mail{color:var(--gold-soft)}
+.lead a.mail:hover{color:#fff}
+.person a.mail svg{width:16px;height:16px;flex:none}
 
 /* ---------- download ---------- */
 .dl{padding-block:0 104px}
@@ -284,7 +289,7 @@ footer b{color:var(--gold-soft);font-weight:600}
     <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل المظهر">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
     </button>
-    <a class="btn btn-gold" href="#download">حمّل التطبيق</a>
+    <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.hadith.app.hadith" target="_blank" rel="noopener">حمّل التطبيق</a>
   </div>
 </header>
 
@@ -296,7 +301,7 @@ footer b{color:var(--gold-soft);font-weight:600}
       <span class="eyebrow"><i></i>تطبيق لقراءة السنة النبوية وحفظها</span>
       <p class="lead">اقرأ الأحاديث من أمهات كتب السنة، واسمعها بصوت مسجَّل، وراجع ما قرأته وحفظته يومًا بيوم من مكان واحد.</p>
       <div class="cta-row">
-        <a class="btn btn-gold" href="#download">حمّل التطبيق</a>
+        <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.hadith.app.hadith" target="_blank" rel="noopener">حمّل التطبيق</a>
         <a class="btn btn-ghost" href="#tour">شاهد التطبيق من الداخل</a>
       </div>
       <div class="chips">
@@ -498,6 +503,10 @@ footer b{color:var(--gold-soft);font-weight:600}
         <div>
           <span class="role">الفكرة والإشراف العلمي</span>
           <h3>أ.د/ أحمد محمد قاسم</h3>
+          <a class="mail" href="mailto:ahmedkassem2482@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            ahmedkassem2482@gmail.com
+          </a>
         </div>
       </article>
       <article class="person rv">
@@ -505,6 +514,10 @@ footer b{color:var(--gold-soft);font-weight:600}
         <div>
           <span class="role">التصميم والديزاين</span>
           <h3>م/ مصطفى شيخون</h3>
+          <a class="mail" href="mailto:mostafa.shikhon@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            mostafa.shikhon@gmail.com
+          </a>
         </div>
       </article>
       <article class="person rv">
@@ -512,6 +525,10 @@ footer b{color:var(--gold-soft);font-weight:600}
         <div>
           <span class="role">البرمجة</span>
           <h3>م/ محمود حسني</h3>
+          <a class="mail" href="mailto:mh_prog2009@yahoo.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            mh_prog2009@yahoo.com
+          </a>
         </div>
       </article>
     </div>
@@ -526,8 +543,7 @@ footer b{color:var(--gold-soft);font-weight:600}
       <h2>ابدأ رحلتك مع السنة اليوم</h2>
       <p>حمّل التطبيق، واختر كتابك، واقرأ أول حديث.</p>
       <div class="cta-row">
-        <!-- ضع رابط التحميل الحقيقي في href -->
-        <a class="btn btn-gold" id="dl-link" href="#download">حمّل التطبيق</a>
+        <a class="btn btn-gold" id="dl-link" href="https://play.google.com/store/apps/details?id=com.hadith.app.hadith" target="_blank" rel="noopener">حمّل التطبيق</a>
       </div>
     </div>
   </div>
@@ -539,7 +555,10 @@ footer b{color:var(--gold-soft);font-weight:600}
     <img src="img/logo.png" alt="حافظ السنة" width="92" height="46" loading="lazy">
     <div class="by">
       برمجة: <b>م/ محمود حسني</b> · تصميم وديزاين: <b>م/ مصطفى شيخون</b><br>
-      الفكرة والإشراف العلمي: <b>أ.د/ أحمد محمد قاسم</b>
+      الفكرة والإشراف العلمي: <b>أ.د/ أحمد محمد قاسم</b><br>
+      تواصل: <a href="mailto:ahmedkassem2482@gmail.com" style="color:var(--gold-soft)">ahmedkassem2482@gmail.com</a>
+      · <a href="mailto:mostafa.shikhon@gmail.com" style="color:var(--gold-soft)">mostafa.shikhon@gmail.com</a>
+      · <a href="mailto:mh_prog2009@yahoo.com" style="color:var(--gold-soft)">mh_prog2009@yahoo.com</a>
     </div>
     <div>© ٢٠٢٦ حافظ السنة</div>
   </div>
